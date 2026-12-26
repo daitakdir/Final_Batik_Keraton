@@ -24,7 +24,7 @@
 
 .block-container {
   max-width: 1120px;
-  padding-top: 2.2rem;
+  padding-top: 4rem;
   padding-bottom: 3rem;
 }
 
@@ -296,7 +296,7 @@ div.stDownloadButton > button {
 /* Responsive tweaks */
 @media (max-width: 768px) {
   .block-container {
-    padding-top: 1.2rem;
+    padding-top: 4rem;
     padding-left: 1rem;
     padding-right: 1rem;
   }

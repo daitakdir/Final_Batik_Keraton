@@ -60,8 +60,8 @@ def render(artifacts: dict, bundle: dict) -> None:
               <div class="bl-stat-label">Research Resources</div>
               <ul style="margin:0.4rem 0 0 1.1rem; font-size:0.93rem; line-height:1.7;">
                 <li><strong>Dataset:</strong> <a href="https://www.kaggle.com/datasets/stefaron/dataset-batik-keraton" target="_blank">Kaggle — Dataset Batik Keraton (v1)</a></li>
-                <li><strong>Code Ocean Capsule:</strong> <a href="https://codeocean.com/capsule/1551991/tree" target="_blank">capsule/1551991</a></li>
-                <li><strong>Publication / DOI Status:</strong> Pending official verification (no DOI claimed)</li>
+                <li><strong>Code Ocean Capsule:</strong> <a href="https://codeocean.com/capsule/0964494/tree/v1" target="_blank" rel="noopener noreferrer">capsule/0964494 (v1)</a></li>
+                <li><strong>Publication / DOI Status:</strong> Published (v1.0) — <a href="https://doi.org/10.24433/CO.1551991.v1" target="_blank" rel="noopener noreferrer">https://doi.org/10.24433/CO.1551991.v1</a></li>
               </ul>
             </div>
             """,
